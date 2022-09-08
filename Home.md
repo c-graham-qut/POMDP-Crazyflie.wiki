@@ -21,8 +21,11 @@ The files that were modified include:
 ### POMDP Problem Definition
 For this project a different POMDP Problem Definition was created to test and demonstrate the Crazyflie Drones. The problem definition can be described as the following: 
 
+## Area of Operations (AoP)
 
---------------------------------------------------------------------------
+## Risk Assessment
+
+
 ## Debugging
 
 ### Firmware Update
