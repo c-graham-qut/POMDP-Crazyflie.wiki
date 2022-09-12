@@ -20,3 +20,7 @@ This variable is located within the 'GridPosition.hpp' file in the following dir
 ```
 .../src/problems/shared
 ```
+
+## Measurement Models
+
+[Lighthouse Positioning System Model](https://www.bitcraze.io/documentation/repository/crazyflie-firmware/master/functional-areas/lighthouse/kalman_measurement_model/)
