@@ -6,6 +6,10 @@
 ## Variables and Classes
 This section will highlight important classes or variables within the software toolkit that can assist with modification and/or understanding of how the code works.
 
+### 'def shar_current_states(scf, Label):
+This function shares the drones current states
+
+
 ### 'SwarmVec'
 The definition of this vairable is located within 'GridPosition.hpp' as the following:
 ```
