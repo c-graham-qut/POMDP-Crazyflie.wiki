@@ -13,7 +13,7 @@ This section will highlight important classes or variables within the software t
 
 ### Simulator.cpp
 
-Writes the state in 'output.txt'.
+Writes the state in 'output.txt'. Lines 342 - 349.
 
 
 ### _def_ drone_control(n, a, stop_event):
