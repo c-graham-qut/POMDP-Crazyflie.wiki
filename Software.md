@@ -11,7 +11,17 @@
 ## Variables and Classes
 This section will highlight important classes or variables within the software toolkit that can assist with modification and/or understanding of how the code works.
 
-### 'def share_current_states(scf, Label):
+### _def_ drone_control(n, a, stop_event):
+This function handles all the communication and control with the drones. 
+
+This function is located within the main python script 'mdf.py'.
+
+The file is located in the following directory: 
+```
+.../src/problems/drones/
+```
+
+### _def_ share_current_states(scf, Label):
 This function shares the drones current positions with the global variables in the main python script 'mdf.py'
 
 
