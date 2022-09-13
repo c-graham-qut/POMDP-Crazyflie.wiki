@@ -11,6 +11,11 @@
 ## Variables and Classes
 This section will highlight important classes or variables within the software toolkit that can assist with modification and/or understanding of how the code works.
 
+### Simulator.cpp
+
+Writes the state in 'output.txt'.
+
+
 ### _def_ drone_control(n, a, stop_event):
 This function handles all the communication and control with the drones. 
 
