@@ -8,8 +8,7 @@
 ### Modify Drone Radio Number
 
 
-## Variables and Classes
-This section will highlight important classes or variables within the software toolkit that can assist with modification and/or understanding of how the code works.
+## Important Files
 
 ### flight.cpp
 This file holds the 'main()' method for running this simulation.
@@ -22,6 +21,9 @@ This file holds the main 'While' loop for the simulation.
 ```
 double Simulator::runSimulation(){}
 ```
+
+## Variables and Classes
+This section will highlight important classes or variables within the software toolkit that can assist with modification and/or understanding of how the code works.
 
 ### _def_ drone_control(n, a, stop_event):
 This function handles all the communication and control with the drones. 
