@@ -18,6 +18,10 @@ This file holds the 'main()' method for running this simulation.
 
 Writes the state in 'output.txt'. Lines 342 - 349.
 
+This file holds the main 'While' loop for the simulation. 
+```
+double Simulator::runSimulation(){}
+```
 
 ### _def_ drone_control(n, a, stop_event):
 This function handles all the communication and control with the drones. 
