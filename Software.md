@@ -7,6 +7,10 @@
 
 ### Modify Drone Radio Number
 
+## How do I make my own function? 
+
+Example:
+In order for a custom function to be recognized by the main POMDP solver the function contents are defined in 'DronesModel.cpp' then called in 'DronesModel.hpp' as an 'override' function. Then, a 'dummy' function is created in 'Model.cpp' (without any contents) and then called in 'Model.hpp'. This allows the POMDP solver to recognize your new function and can call it within the main POMDP simulation files. 
 
 ## Important Files
 
@@ -21,6 +25,10 @@ This file holds the main 'While' loop for the simulation.
 ```
 double Simulator::runSimulation(){}
 ```
+
+### Model.cpp
+
+
 
 ## Variables and Classes
 This section will highlight important classes or variables within the software toolkit that can assist with modification and/or understanding of how the code works.
