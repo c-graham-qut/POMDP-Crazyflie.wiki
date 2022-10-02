@@ -1,1 +1,1 @@
-TEst
+[Log Configuration Variables and Names](https://www.bitcraze.io/documentation/repository/crazyflie-firmware/master/api/logs/#lighthouse)
